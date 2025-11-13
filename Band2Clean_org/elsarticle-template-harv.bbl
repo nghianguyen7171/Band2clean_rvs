@@ -1,0 +1,128 @@
+\begin{thebibliography}{10}
+\expandafter\ifx\csname url\endcsname\relax
+  \def\url#1{\texttt{#1}}\fi
+\expandafter\ifx\csname urlprefix\endcsname\relax\def\urlprefix{URL }\fi
+\expandafter\ifx\csname href\endcsname\relax
+  \def\href#1#2{#2} \def\path#1{#1}\fi
+
+\bibitem{qin2018bci}
+Z.~Qin, Q.~Li, High rate bci with portable devices based on eeg, Smart Health 9 (2018) 115--128.
+
+\bibitem{birbaumer2006bci}
+N.~Birbaumer, C.~Weber, C.~Neuper, E.~Buch, K.~Haapen, L.~Cohen, Physiological regulation of thinking: brain–computer interface (bci) research, Progress in Brain Research 159 (2006) 369--391.
+
+\bibitem{chaddad2023review}
+A.~Chaddad, et~al., Electroencephalography signal processing: A comprehensive review and analysis of methods and techniques, arXiv preprint (2023).
+
+\bibitem{sun2020rescnn}
+W.~Sun, Y.~Su, X.~Wu, A novel end-to-end 1d-rescnn model to remove artifact from eeg signals, Neurocomputing 404 (2020) 108--121.
+
+\bibitem{jiang2019review}
+X.~Jiang, G.-B. Bian, Z.~Tian, Removal of artifacts from eeg signals: a review, Sensors 19~(5) (2019) 987.
+
+\bibitem{he2004adaptive}
+P.~He, G.~Wilson, C.~Russell, Removal of ocular artifacts from eeg using adaptive filtering, IEEE Transactions on Biomedical Engineering (2004).
+
+\bibitem{makeig1996ica}
+S.~Makeig, A.~Bell, T.-P. Jung, T.~Sejnowski, Independent component analysis of electroencephalographic data, Neural Computation (1996).
+
+\bibitem{delorme2004eeglab}
+A.~Delorme, S.~Makeig, Eeglab: An open-source toolbox for eeg signal processing, Journal of Neuroscience Methods (2004).
+
+\bibitem{zhang2020eegdenoisenet}
+H.~Zhang, M.~Zhao, C.~Wei, D.~Mantini, Z.~Li, Q.~Liu, Eegdenoisenet: A benchmark dataset for end-to-end deep learning solutions of eeg denoising, arXiv preprint arXiv:2009.11662 (2020).
+
+\bibitem{albawi2017cnn}
+S.~Albawi, T.~A. Mohammed, S.~Al-Zawi, Understanding of a convolutional neural network, in: 2017 International Conference on Engineering and Technology (ICET), IEEE, 2017, pp. 1--6.
+
+\bibitem{zhang2021cnn}
+H.~Zhang, C.~Wei, M.~Zhao, Q.~Liu, H.~Wu, A novel convolutional neural network model to remove muscle artifacts from eeg, in: Proc. IEEE Int. Conf. Acoust., Speech Signal Process. (ICASSP), 2021, pp. 1265--1269.
+
+\bibitem{zaremba2014rnn}
+W.~Zaremba, I.~Sutskever, O.~Vinyals, Recurrent neural network regularization, arXiv preprint arXiv:1409.2329 (2014).
+
+\bibitem{lstm1997}
+S.~Hochreiter, J.~Schmidhuber, Long short-term memory, Neural Computation 9~(8) (1997) 1735--1780.
+
+\bibitem{mcintosh2021bcg}
+J.~R. McIntosh, J.~Yao, L.~Hong, J.~Faller, P.~Sajda, Ballistocardiogram artifact reduction in simultaneous eeg-fmri using deep learning, IEEE Transactions on Biomedical Engineering 68~(1) (2021) 78--89.
+
+\bibitem{pu2022eegdnet}
+X.~Pu, P.~Yi, K.~Chen, Z.~Ma, D.~Zhao, Y.~Ren, Eegdnet: Fusing non-local and local self-similarity for 1-d eeg signal denoising with 2-d transformer, Computers in Biology and Medicine 151 (2022) 106248.
+\newblock \href {https://doi.org/10.1016/j.compbiomed.2022.106248} {\path{doi:10.1016/j.compbiomed.2022.106248}}.
+
+\bibitem{chen2024denoiseformer}
+J.~Chen, D.~Pi, X.~Jiang, Y.~Xu, Y.~Chen, X.~Wang, Denoiseformer: A transformer-based approach for single-channel eeg artifact removal, IEEE Transactions on Instrumentation and Measurement 73 (2024) 1--16.
+\newblock \href {https://doi.org/10.1109/TIM.2023.3341114} {\path{doi:10.1109/TIM.2023.3341114}}.
+
+\bibitem{wang2024eegdir}
+B.~Wang, F.~Deng, P.~Jiang, Eegdir: Electroencephalogram denoising network for temporal information storage and global modeling through retentive network, Computers in Biology and Medicine 177 (2024) 108626.
+\newblock \href {https://doi.org/10.1016/j.compbiomed.2024.108626} {\path{doi:10.1016/j.compbiomed.2024.108626}}.
+
+\bibitem{klados2011regica}
+M.~Klados, C.~Papadelis, C.~Braun, P.~Bamidis, Reg-ica: a hybrid methodology combining blind source separation and regression techniques for the rejection of ocular artifacts, Biomedical Signal Processing and Control 6~(3) (2011) 291--300.
+
+\bibitem{sweeney2013eemdcca}
+K.~Sweeney, S.~Mcloone, T.~Ward, The use of ensemble empirical mode decomposition with canonical correlation analysis as a novel artifact removal technique, IEEE Transactions on Biomedical Engineering 60~(1) (2013) 97--105.
+
+\bibitem{chen2014eemdcca}
+X.~Chen, C.~He, H.~Peng, Removal of muscle artifacts from single-channel eeg based on ensemble empirical mode decomposition and multiset canonical correlation analysis, Journal of Applied Mathematics (2014).
+
+\bibitem{mannan2016hybridica}
+M.~Mannan, M.~Jeong, M.~Kamran, Hybrid ica—regression: Automatic identification and removal of ocular artifacts from electroencephalographic signals, Frontiers in Human Neuroscience 10 (2016) 193.
+\newblock \href {https://doi.org/10.3389/fnhum.2016.00193} {\path{doi:10.3389/fnhum.2016.00193}}.
+
+\bibitem{weidong2001wavelet}
+Z.~Weidong, L.~Yingyuan, Eeg multiresolution analysis using wavelet transform, in: Proceedings of the 23rd Annual International Conference of the IEEE Engineering in Medicine and Biology Society, IEEE, 2001, pp. 1854--1856.
+
+\bibitem{yang2018ocularremoval}
+B.~Yang, K.~Duan, C.~Fan, C.~Hu, J.~Wang, Automatic ocular artifacts removal in eeg using deep learning, Biomedical Signal Processing and Control 43 (2018) 148--158.
+
+\bibitem{wang2024witunet}
+B.~Wang, F.~Deng, P.~Jiang, S.~Wang, X.~Han, H.~Zheng, Witunet: A u-shaped architecture integrating cnn and transformer for improved feature alignment and local information fusion, arXiv preprint arXiv:2404.09533 (2024).
+
+\bibitem{aynali2020gruautoencoder}
+E.~Aynali, Noise reduction of eeg signals using autoencoders built upon gru based rnn layersUnpublished (2020).
+
+\bibitem{hanrahan2019autoencoder}
+C.~Hanrahan, Noise reduction in eeg signals using convolutional autoencoding techniques, unpublished (2019).
+
+\bibitem{xiong2024dualpathway}
+W.~Xiong, L.~Ma, H.~Li, A general dual-pathway network for eeg denoising, Frontiers in Neuroscience 17 (2024).
+\newblock \href {https://doi.org/10.3389/fnins.2023.1258024} {\path{doi:10.3389/fnins.2023.1258024}}.
+
+\bibitem{kalita2024aneeg}
+B.~Kalita, N.~Deb, D.~Das, Aneeg: Leveraging deep learning for effective artifact removal in eeg data, Scientific Reports 14 (2024) 24234.
+\newblock \href {https://doi.org/10.1038/s41598-024-75091-z} {\path{doi:10.1038/s41598-024-75091-z}}.
+
+\bibitem{buzsaki2006rhythms}
+G.~Buzsáki, Rhythms of the Brain, Oxford University Press, 2006.
+
+\bibitem{niedermeyer2005electroencephalography}
+E.~Niedermeyer, F.~L. da~Silva, Electroencephalography: Basic Principles, Clinical Applications, and Related Fields, 5th Edition, Lippincott Williams \& Wilkins, 2005.
+
+\bibitem{smith1997dsp}
+S.~W. Smith, The Scientist and Engineer's Guide to Digital Signal Processing, California Technical Publishing, 1997.
+
+\bibitem{roy2019dlreview}
+Y.~Roy, et~al., Deep learning-based electroencephalography analysis: a systematic review, Journal of Neural Engineering 16~(5) (2019) 051001.
+
+\bibitem{craik2019eegdl}
+A.~Craik, et~al., Deep learning for electroencephalogram (eeg) classification tasks: a review, Journal of Neural Engineering 16~(3) (2019) 031001.
+
+\bibitem{uriguen2015artifact}
+J.~A. Urigüen, B.~Garcia-Zapirain, Eeg artifact removal—state-of-the-art and guidelines, Journal of Neural Engineering 12~(3) (2015) 031001.
+
+\bibitem{mammone2012waveletica}
+N.~Mammone, et~al., Automatic artifact rejection from multichannel scalp eeg by wavelet ica, IEEE Sensors Journal 12~(3) (2012) 533--542.
+
+\bibitem{mowla2015bsswavelet}
+M.~R. Mowla, et~al., Artifacts-matched blind source separation and wavelet transform for multichannel eeg denoising, Biomedical Signal Processing and Control 22 (2015) 111--118.
+
+\bibitem{lotte2018reviewbci}
+F.~Lotte, et~al., A review of classification algorithms for eeg-based brain–computer interfaces: a 10 year update, Journal of Neural Engineering 15~(3) (2018) 031005.
+
+\bibitem{rashid2020bci}
+M.~Rashid, et~al., Current status, challenges, and possible solutions of eeg-based brain-computer interface: a comprehensive review, Frontiers in Neurorobotics 14 (2020) 25.
+
+\end{thebibliography}

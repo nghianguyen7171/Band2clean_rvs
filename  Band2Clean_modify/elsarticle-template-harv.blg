@@ -1,0 +1,48 @@
+This is BibTeX, Version 0.99d (TeX Live 2025)
+Capacity: max_strings=200000, hash_size=200000, hash_prime=170003
+The top-level auxiliary file: elsarticle-template-harv.aux
+The style file: elsarticle-num.bst
+Database file #1: full_bib_29_entries.bib
+Warning--empty journal in aynali2020gruautoencoder
+You've used 40 entries,
+            2952 wiz_defined-function locations,
+            914 strings with 12446 characters,
+and the built_in function-call counts, 12205 in all, are:
+= -- 1193
+> -- 411
+< -- 5
++ -- 163
+- -- 123
+* -- 886
+:= -- 1686
+add.period$ -- 69
+call.type$ -- 40
+change.case$ -- 41
+chr.to.int$ -- 6
+cite$ -- 41
+duplicate$ -- 358
+empty$ -- 1340
+format.name$ -- 159
+if$ -- 3163
+int.to.chr$ -- 0
+int.to.str$ -- 40
+missing$ -- 42
+newline$ -- 157
+num.names$ -- 40
+pop$ -- 224
+preamble$ -- 1
+purify$ -- 0
+quote$ -- 0
+skip$ -- 832
+stack$ -- 0
+substring$ -- 548
+swap$ -- 122
+text.length$ -- 3
+text.prefix$ -- 0
+top$ -- 0
+type$ -- 0
+warning$ -- 1
+while$ -- 82
+width$ -- 42
+write$ -- 387
+(There was 1 warning)

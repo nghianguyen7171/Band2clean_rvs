@@ -1,0 +1,166 @@
+\relax 
+\providecommand\hyper@newdestlabel[2]{}
+\providecommand\HyField@AuxAddToFields[1]{}
+\providecommand\HyField@AuxAddToCoFields[2]{}
+\Newlabel{cor1}{1}
+\Newlabel{label1}{a}
+\Newlabel{label2}{b}
+\citation{qin2018bci,birbaumer2006bci,jiang2019review}
+\citation{chaddad2023review,sun2020rescnn}
+\citation{he2004adaptive,makeig1996ica}
+\citation{delorme2004eeglab}
+\citation{yang2018ocularremoval,wang2024witunet,aynali2020gruautoencoder}
+\citation{albawi2017cnn,zhang2021cnn,sun2020rescnn}
+\citation{hanrahan2019autoencoder}
+\citation{pu2022eegdnet,chen2024denoiseformer,wang2024eegdir}
+\@writefile{toc}{\contentsline {section}{\numberline {1}Introduction}{2}{section.1}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {1.1}Background}{2}{subsection.1.1}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {1.2}Problem Definition}{3}{subsection.1.2}\protected@file@percent }
+\citation{klados2011regica}
+\citation{mammone2012waveletica}
+\citation{mowla2015bsswavelet}
+\citation{klados2011regica}
+\citation{sweeney2013eemdcca,chen2014eemdcca,mannan2016hybridica}
+\citation{delorme2004eeglab}
+\citation{makeig1996ica}
+\citation{weidong2001wavelet}
+\citation{yang2018ocularremoval,wang2024witunet,aynali2020gruautoencoder}
+\citation{yang2018ocularremoval}
+\citation{liu2022dualattention,he2023multibranch}
+\citation{wang2024crossmodal}
+\citation{rao2023generative}
+\citation{sun2020rescnn}
+\citation{hanrahan2019autoencoder}
+\citation{pu2022eegdnet}
+\citation{wang2024eegdir}
+\@writefile{toc}{\contentsline {section}{\numberline {2}Related Works}{4}{section.2}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {2.1}Traditional EEG Denoising Approaches}{4}{subsection.2.1}\protected@file@percent }
+\citation{zaremba2014rnn}
+\citation{zhang2020eegdenoisenet}
+\@writefile{toc}{\contentsline {subsection}{\numberline {2.2}Deep Learning Methods}{5}{subsection.2.2}\protected@file@percent }
+\citation{xiong2024dualpathway,kalita2024aneeg}
+\citation{buzsaki2006rhythms,niedermeyer2005electroencephalography}
+\citation{smith1997dsp}
+\citation{roy2019dlreview,craik2019eegdl}
+\citation{jiang2019review,uriguen2015artifact}
+\citation{mammone2012waveletica,mowla2015bsswavelet}
+\citation{lotte2018reviewbci,rashid2020bci}
+\@writefile{toc}{\contentsline {section}{\numberline {3}Proposed Method}{6}{section.3}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {3.1}Overview}{6}{subsection.3.1}\protected@file@percent }
+\@writefile{lof}{\contentsline {figure}{\numberline {1}{\ignorespaces \texthl  {Workflow of the band-specific EEG denoising framework, illustrating FFT-based decomposition into six canonical bands, per-band denoising, and reconstruction of the cleaned EEG signal.}}}{7}{figure.1}\protected@file@percent }
+\newlabel{fig:framework}{{1}{7}{\revision {Workflow of the band-specific EEG denoising framework, illustrating FFT-based decomposition into six canonical bands, per-band denoising, and reconstruction of the cleaned EEG signal.}}{figure.1}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {3.2}Band Decomposition}{7}{subsection.3.2}\protected@file@percent }
+\@writefile{lof}{\contentsline {figure}{\numberline {2}{\ignorespaces The full EEG signal $x(t)$ is transformed into the frequency domain via FFT. Six canonical EEG bands are extracted, and each is reconstructed into the time domain using inverse FFT (iFFT).}}{8}{figure.2}\protected@file@percent }
+\newlabel{fig:fft_pipeline}{{2}{8}{The full EEG signal $x(t)$ is transformed into the frequency domain via FFT. Six canonical EEG bands are extracted, and each is reconstructed into the time domain using inverse FFT (iFFT)}{figure.2}{}}
+\@writefile{lof}{\contentsline {figure}{\numberline {3}{\ignorespaces  Visualization of a contaminated EEG+EMG signal (SNR = –5) and its decomposition into six canonical frequency bands. }}{9}{figure.3}\protected@file@percent }
+\newlabel{fig:CANON}{{3}{9}{Visualization of a contaminated EEG+EMG signal (SNR = –5) and its decomposition into six canonical frequency bands}{figure.3}{}}
+\@writefile{lof}{\contentsline {figure}{\numberline {4}{\ignorespaces  Band-wise noise distribution across SNR levels for EEG contaminated by EMG artifacts. The High Frequencies band exhibits the greatest noise energy, consistent with the broadband and high-frequency nature of EMG contamination. }}{10}{figure.4}\protected@file@percent }
+\newlabel{fig:EMG_DIST}{{4}{10}{Band-wise noise distribution across SNR levels for EEG contaminated by EMG artifacts. The High Frequencies band exhibits the greatest noise energy, consistent with the broadband and high-frequency nature of EMG contamination}{figure.4}{}}
+\@writefile{lof}{\contentsline {figure}{\numberline {5}{\ignorespaces  Band-wise noise distribution across SNR levels for EEG contaminated by EOG artifacts. The Delta band shows the highest noise power, confirming the low-frequency dominance of EOG signals. }}{10}{figure.5}\protected@file@percent }
+\newlabel{fig:eog_DIST}{{5}{10}{Band-wise noise distribution across SNR levels for EEG contaminated by EOG artifacts. The Delta band shows the highest noise power, confirming the low-frequency dominance of EOG signals}{figure.5}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {3.3}Signal Reconstruction and Validation}{11}{subsection.3.3}\protected@file@percent }
+\@writefile{lof}{\contentsline {figure}{\numberline {6}{\ignorespaces The original noise-free EEG signal (blue) is compared to the reconstructed signal (yellow) obtained by decomposing and recombining the six canonical EEG frequency bands.}}{12}{figure.6}\protected@file@percent }
+\newlabel{fig:recon_clean}{{6}{12}{The original noise-free EEG signal (blue) is compared to the reconstructed signal (yellow) obtained by decomposing and recombining the six canonical EEG frequency bands}{figure.6}{}}
+\@writefile{lof}{\contentsline {figure}{\numberline {7}{\ignorespaces EEG signal contaminated with EMG artifacts (blue) compared to the reconstructed signal (yellow) after band decomposition and recombination.}}{12}{figure.7}\protected@file@percent }
+\newlabel{fig:recon_emg}{{7}{12}{EEG signal contaminated with EMG artifacts (blue) compared to the reconstructed signal (yellow) after band decomposition and recombination}{figure.7}{}}
+\@writefile{lot}{\contentsline {table}{\numberline {1}{\ignorespaces Reconstruction results for EMG-contaminated EEG across SNR levels.}}{13}{table.1}\protected@file@percent }
+\newlabel{tab:recon_results}{{1}{13}{Reconstruction results for EMG-contaminated EEG across SNR levels}{table.1}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {3.4}Baseline Models}{13}{subsection.3.4}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsubsection}{\numberline {3.4.1}Convolutional Neural Network (CNN)}{13}{subsubsection.3.4.1}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsubsection}{\numberline {3.4.2}Long Short-Term Memory Network (LSTM)}{14}{subsubsection.3.4.2}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsubsection}{\numberline {3.4.3}One-Dimensional Residual CNN (1D-ResCNN)}{14}{subsubsection.3.4.3}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {3.5}Band2CleanFormer (Proposed Method)}{14}{subsection.3.5}\protected@file@percent }
+\@writefile{lof}{\contentsline {figure}{\numberline {8}{\ignorespaces \texthl  {Overview of the proposed Band2CleanFormer architecture. The model illustrates how six band-specific channels are processed through the CNN encoder, positional encoding, Transformer encoder, and reconstruction head to produce a denoised EEG output.}}}{15}{figure.8}\protected@file@percent }
+\newlabel{fig:band2cleanformer}{{8}{15}{\revision {Overview of the proposed Band2CleanFormer architecture. The model illustrates how six band-specific channels are processed through the CNN encoder, positional encoding, Transformer encoder, and reconstruction head to produce a denoised EEG output.}}{figure.8}{}}
+\citation{zhang2020eegdenoisenet}
+\@writefile{toc}{\contentsline {section}{\numberline {4}Result and Discussion}{16}{section.4}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {4.1}Dataset}{16}{subsection.4.1}\protected@file@percent }
+\@writefile{lof}{\contentsline {figure}{\numberline {9}{\ignorespaces \texthl  {Comparison between clean EEG (blue) and EEG contaminated with EOG noise (green) at SNR = –7 dB. The overlay highlights low-frequency drift and amplitude distortion introduced by ocular artifacts.}}}{17}{figure.9}\protected@file@percent }
+\newlabel{fig:eog-contamination}{{9}{17}{\revision {Comparison between clean EEG (blue) and EEG contaminated with EOG noise (green) at SNR = –7 dB. The overlay highlights low-frequency drift and amplitude distortion introduced by ocular artifacts.}}{figure.9}{}}
+\@writefile{lof}{\contentsline {figure}{\numberline {10}{\ignorespaces Comparison between clean EEG (blue) and EEG contaminated with EMG noise (red) at SNR = –7 dB.}}{18}{figure.10}\protected@file@percent }
+\newlabel{fig:emg-contamination}{{10}{18}{Comparison between clean EEG (blue) and EEG contaminated with EMG noise (red) at SNR = –7 dB}{figure.10}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {4.2}Comparison Methods}{18}{subsection.4.2}\protected@file@percent }
+\citation{pu2022eegdnet}
+\citation{wang2024eegdir}
+\@writefile{toc}{\contentsline {subsection}{\numberline {4.3}Evaluation Metrics}{20}{subsection.4.3}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {4.4}Result and Discussion}{21}{subsection.4.4}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsubsection}{\numberline {4.4.1}Baseline Comparison}{21}{subsubsection.4.4.1}\protected@file@percent }
+\newlabel{sec:baseline}{{4.4.1}{21}{Baseline Comparison}{subsubsection.4.4.1}{}}
+\@writefile{lof}{\contentsline {figure}{\numberline {11}{\ignorespaces Comparison of denoising performance for EOG artifacts across CNN, LSTM, and 1D-ResCNN using full signal vs. band-specific training.}}{22}{figure.11}\protected@file@percent }
+\newlabel{fig:eog_models}{{11}{22}{Comparison of denoising performance for EOG artifacts across CNN, LSTM, and 1D-ResCNN using full signal vs. band-specific training}{figure.11}{}}
+\@writefile{lof}{\contentsline {figure}{\numberline {12}{\ignorespaces This figure shows the denoising performance of CNN, LSTM, and 1D-ResCNN models for EMG-contaminated EEG signals at different SNR levels.}}{23}{figure.12}\protected@file@percent }
+\newlabel{fig:emg_models}{{12}{23}{This figure shows the denoising performance of CNN, LSTM, and 1D-ResCNN models for EMG-contaminated EEG signals at different SNR levels}{figure.12}{}}
+\@writefile{lot}{\contentsline {table}{\numberline {2}{\ignorespaces Average denoising performance of EOG-contaminated EEG across SNR levels (–7 dB to +2 dB). Metrics: Relative Root Mean Squared Error in time (RRMSE$_t$), frequency (RRMSE$_s$), and Pearson Correlation Coefficient (CC).}}{24}{table.2}\protected@file@percent }
+\newlabel{tab:eog_results}{{2}{24}{Average denoising performance of EOG-contaminated EEG across SNR levels (–7 dB to +2 dB). Metrics: Relative Root Mean Squared Error in time (RRMSE$_t$), frequency (RRMSE$_s$), and Pearson Correlation Coefficient (CC)}{table.2}{}}
+\@writefile{lot}{\contentsline {table}{\numberline {3}{\ignorespaces Average denoising performance of EMG-contaminated EEG across SNR levels (–7 dB to +2 dB). Metrics: Relative Root Mean Squared Error in time (RRMSE$_t$), frequency (RRMSE$_s$), and Pearson Correlation Coefficient (CC).}}{24}{table.3}\protected@file@percent }
+\newlabel{tab:emg_results}{{3}{24}{Average denoising performance of EMG-contaminated EEG across SNR levels (–7 dB to +2 dB). Metrics: Relative Root Mean Squared Error in time (RRMSE$_t$), frequency (RRMSE$_s$), and Pearson Correlation Coefficient (CC)}{table.3}{}}
+\@writefile{lof}{\contentsline {figure}{\numberline {13}{\ignorespaces \texthl  {Denoising results of 1D ResCNN on EMG-contaminated EEG using time-domain full signal (green) and band-specific (orange) inputs. The top panel shows the full signal, and the bottom panel zooms into the segment from time 320 to 380. Band-specific ResCNN more closely follows the clean EEG (blue), especially in regions with fast transitions.}}}{25}{figure.13}\protected@file@percent }
+\newlabel{fig:figure13}{{13}{25}{\revision {Denoising results of 1D ResCNN on EMG-contaminated EEG using time-domain full signal (green) and band-specific (orange) inputs. The top panel shows the full signal, and the bottom panel zooms into the segment from time 320 to 380. Band-specific ResCNN more closely follows the clean EEG (blue), especially in regions with fast transitions.}}{figure.13}{}}
+\@writefile{lof}{\contentsline {figure}{\numberline {14}{\ignorespaces \texthl  {CNN denoising results on EMG-contaminated EEG. The full signal and zoomed-in region (time 200–260) are shown. Band-specific CNN better matches the clean EEG (blue), while the full-signal CNN over-smooths key transitions.}}}{25}{figure.14}\protected@file@percent }
+\newlabel{fig:figure14}{{14}{25}{\revision {CNN denoising results on EMG-contaminated EEG. The full signal and zoomed-in region (time 200–260) are shown. Band-specific CNN better matches the clean EEG (blue), while the full-signal CNN over-smooths key transitions.}}{figure.14}{}}
+\@writefile{lof}{\contentsline {figure}{\numberline {15}{\ignorespaces \texthl  {LSTM-based denoising of EMG-contaminated EEG using full-signal (green) and band-specific (orange) time-domain inputs. The zoomed-in segment (time 320–380) shows that the band-specific model achieves closer alignment with the clean EEG (blue), contrary to earlier assumptions. Quantitative results support this, indicating that band-specific LSTM denoising improves accuracy.}}}{26}{figure.15}\protected@file@percent }
+\newlabel{fig:figure15}{{15}{26}{\revision {LSTM-based denoising of EMG-contaminated EEG using full-signal (green) and band-specific (orange) time-domain inputs. The zoomed-in segment (time 320–380) shows that the band-specific model achieves closer alignment with the clean EEG (blue), contrary to earlier assumptions. Quantitative results support this, indicating that band-specific LSTM denoising improves accuracy.}}{figure.15}{}}
+\@writefile{lof}{\contentsline {figure}{\numberline {16}{\ignorespaces \texthl  {Denoising of EOG-contaminated EEG using 1D-ResCNN. The zoomed-in region (time 290–350) highlights how the band-specific output (orange) better preserves the temporal structure of the clean EEG (blue) compared to the full-signal model (green).}}}{26}{figure.16}\protected@file@percent }
+\newlabel{fig:figure16}{{16}{26}{\revision {Denoising of EOG-contaminated EEG using 1D-ResCNN. The zoomed-in region (time 290–350) highlights how the band-specific output (orange) better preserves the temporal structure of the clean EEG (blue) compared to the full-signal model (green).}}{figure.16}{}}
+\@writefile{lof}{\contentsline {figure}{\numberline {17}{\ignorespaces \texthl  {CNN-based denoising of EOG-contaminated EEG. The zoomed region (time 180–240) shows that the band-specific CNN preserves both peaks and troughs more accurately than the full-signal CNN.}}}{27}{figure.17}\protected@file@percent }
+\newlabel{fig:figure17}{{17}{27}{\revision {CNN-based denoising of EOG-contaminated EEG. The zoomed region (time 180–240) shows that the band-specific CNN preserves both peaks and troughs more accurately than the full-signal CNN.}}{figure.17}{}}
+\@writefile{lof}{\contentsline {figure}{\numberline {18}{\ignorespaces \texthl  {LSTM denoising of EOG-contaminated EEG using full and band-specific inputs. In the zoomed segment (time 180–240), the band-specific LSTM output better follows the clean EEG waveform, demonstrating effective suppression of EOG artifacts.}}}{27}{figure.18}\protected@file@percent }
+\newlabel{fig:figure18}{{18}{27}{\revision {LSTM denoising of EOG-contaminated EEG using full and band-specific inputs. In the zoomed segment (time 180–240), the band-specific LSTM output better follows the clean EEG waveform, demonstrating effective suppression of EOG artifacts.}}{figure.18}{}}
+\@writefile{toc}{\contentsline {subsubsection}{\numberline {4.4.2}Comparison with State-of-the-Art Methods}{28}{subsubsection.4.4.2}\protected@file@percent }
+\@writefile{lot}{\contentsline {table}{\numberline {4}{\ignorespaces Quantitative comparison of denoising performance for EOG-contaminated EEG signals across SNR levels (–7 dB to +2 dB), using EEGDNet, EEGDiR, and the proposed Band2CleanFormer. Evaluation metrics include RRMSE$_t$, RRMSE$_s$, and CC.}}{29}{table.4}\protected@file@percent }
+\newlabel{tab:eog_sota}{{4}{29}{Quantitative comparison of denoising performance for EOG-contaminated EEG signals across SNR levels (–7 dB to +2 dB), using EEGDNet, EEGDiR, and the proposed Band2CleanFormer. Evaluation metrics include RRMSE$_t$, RRMSE$_s$, and CC}{table.4}{}}
+\@writefile{lot}{\contentsline {table}{\numberline {5}{\ignorespaces Quantitative comparison of denoising performance for EMG-contaminated EEG signals across SNR levels (–7 dB to +2 dB), using EEGDNet, EEGDiR, and the proposed Band2CleanFormer. Evaluation metrics include RRMSE$_t$, RRMSE$_s$, and CC.}}{29}{table.5}\protected@file@percent }
+\newlabel{tab:emg_sota}{{5}{29}{Quantitative comparison of denoising performance for EMG-contaminated EEG signals across SNR levels (–7 dB to +2 dB), using EEGDNet, EEGDiR, and the proposed Band2CleanFormer. Evaluation metrics include RRMSE$_t$, RRMSE$_s$, and CC}{table.5}{}}
+\@writefile{lof}{\contentsline {figure}{\numberline {19}{\ignorespaces Comparison of denoising performance on EMG-contaminated EEG across SNR levels for EEGDNet, EEGDiR, and the proposed Band2CleanFormer. }}{29}{figure.19}\protected@file@percent }
+\newlabel{fig:figure19}{{19}{29}{Comparison of denoising performance on EMG-contaminated EEG across SNR levels for EEGDNet, EEGDiR, and the proposed Band2CleanFormer}{figure.19}{}}
+\@writefile{lof}{\contentsline {figure}{\numberline {20}{\ignorespaces Comparison the denoising performance of EEGDNet, EEGDiR, and our proposed model under varying EOG artifact levels from –7 dB to +2 dB SNR. }}{30}{figure.20}\protected@file@percent }
+\newlabel{fig:figure20}{{20}{30}{Comparison the denoising performance of EEGDNet, EEGDiR, and our proposed model under varying EOG artifact levels from –7 dB to +2 dB SNR}{figure.20}{}}
+\@writefile{lof}{\contentsline {figure}{\numberline {21}{\ignorespaces \texthl  {EEG Signal Comparison under EOG artifacts: Band2CleanFormer versus baseline models. The full segment (top) and zoomed view (bottom) show that Band2CleanFormer follows the clean waveform more closely than EEGDiR and EEGDNet, especially around slow drifts.}}}{31}{figure.21}\protected@file@percent }
+\newlabel{fig:zoomed_eog}{{21}{31}{\revision {EEG Signal Comparison under EOG artifacts: Band2CleanFormer versus baseline models. The full segment (top) and zoomed view (bottom) show that Band2CleanFormer follows the clean waveform more closely than EEGDiR and EEGDNet, especially around slow drifts.}}{figure.21}{}}
+\@writefile{lof}{\contentsline {figure}{\numberline {22}{\ignorespaces \texthl  {EEG Signal Comparison under EMG artifacts: Band2CleanFormer versus baseline models. The full segment (top) and zoomed view (bottom) demonstrate superior suppression of high-frequency bursts, with Band2CleanFormer retaining sharp transitions closer to the clean reference.}}}{32}{figure.22}\protected@file@percent }
+\newlabel{fig:zoomed_emg}{{22}{32}{\revision {EEG Signal Comparison under EMG artifacts: Band2CleanFormer versus baseline models. The full segment (top) and zoomed view (bottom) demonstrate superior suppression of high-frequency bursts, with Band2CleanFormer retaining sharp transitions closer to the clean reference.}}{figure.22}{}}
+\@writefile{toc}{\contentsline {section}{\numberline {5}Conclusion}{32}{section.5}\protected@file@percent }
+\bibstyle{elsarticle-num}
+\bibdata{full_bib_29_entries}
+\bibcite{qin2018bci}{{1}{}{{}}{{}}}
+\bibcite{birbaumer2006bci}{{2}{}{{}}{{}}}
+\bibcite{jiang2019review}{{3}{}{{}}{{}}}
+\bibcite{chaddad2023review}{{4}{}{{}}{{}}}
+\bibcite{sun2020rescnn}{{5}{}{{}}{{}}}
+\bibcite{he2004adaptive}{{6}{}{{}}{{}}}
+\bibcite{makeig1996ica}{{7}{}{{}}{{}}}
+\bibcite{delorme2004eeglab}{{8}{}{{}}{{}}}
+\bibcite{yang2018ocularremoval}{{9}{}{{}}{{}}}
+\bibcite{wang2024witunet}{{10}{}{{}}{{}}}
+\bibcite{aynali2020gruautoencoder}{{11}{}{{}}{{}}}
+\bibcite{albawi2017cnn}{{12}{}{{}}{{}}}
+\bibcite{zhang2021cnn}{{13}{}{{}}{{}}}
+\bibcite{hanrahan2019autoencoder}{{14}{}{{}}{{}}}
+\bibcite{pu2022eegdnet}{{15}{}{{}}{{}}}
+\bibcite{chen2024denoiseformer}{{16}{}{{}}{{}}}
+\bibcite{wang2024eegdir}{{17}{}{{}}{{}}}
+\bibcite{klados2011regica}{{18}{}{{}}{{}}}
+\bibcite{mammone2012waveletica}{{19}{}{{}}{{}}}
+\bibcite{mowla2015bsswavelet}{{20}{}{{}}{{}}}
+\bibcite{sweeney2013eemdcca}{{21}{}{{}}{{}}}
+\bibcite{chen2014eemdcca}{{22}{}{{}}{{}}}
+\bibcite{mannan2016hybridica}{{23}{}{{}}{{}}}
+\bibcite{weidong2001wavelet}{{24}{}{{}}{{}}}
+\bibcite{liu2022dualattention}{{25}{}{{}}{{}}}
+\bibcite{he2023multibranch}{{26}{}{{}}{{}}}
+\bibcite{wang2024crossmodal}{{27}{}{{}}{{}}}
+\bibcite{rao2023generative}{{28}{}{{}}{{}}}
+\bibcite{zaremba2014rnn}{{29}{}{{}}{{}}}
+\bibcite{zhang2020eegdenoisenet}{{30}{}{{}}{{}}}
+\bibcite{xiong2024dualpathway}{{31}{}{{}}{{}}}
+\bibcite{kalita2024aneeg}{{32}{}{{}}{{}}}
+\bibcite{buzsaki2006rhythms}{{33}{}{{}}{{}}}
+\bibcite{niedermeyer2005electroencephalography}{{34}{}{{}}{{}}}
+\bibcite{smith1997dsp}{{35}{}{{}}{{}}}
+\bibcite{roy2019dlreview}{{36}{}{{}}{{}}}
+\bibcite{craik2019eegdl}{{37}{}{{}}{{}}}
+\bibcite{uriguen2015artifact}{{38}{}{{}}{{}}}
+\bibcite{lotte2018reviewbci}{{39}{}{{}}{{}}}
+\bibcite{rashid2020bci}{{40}{}{{}}{{}}}
+\providecommand\NAT@force@numbers{}\NAT@force@numbers
+\gdef \@abspage@last{39}
